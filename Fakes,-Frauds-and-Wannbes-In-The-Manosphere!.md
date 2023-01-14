@@ -1,0 +1,29 @@
+# Fakes, Frauds and Wannbes In The Manosphere!
+
+By Ra Heru Nu Nefer
+
+![pagla](https://user-images.githubusercontent.com/122387181/212464110-418e4dd8-ac32-4b87-a59c-f523cc0c2aaf.jpg)
+
+The dating market has gone through many changes over the course of years and especially with COVID. With men, especially black men, for forty years mainstream media has been unfair in listening to their views and perspectives. This has created an imbalance with women gaining the lion’s share of media attention and the discussion. In response, we’ve men who were looking to have their voices heard join the quote “manosphere.” However, no matter what men try to do to improve their dating prospects they come under attack by women’s feminist activist groups. With the rise and fall of Kevin Samuels there has been a pivot in the online relationship community. Kevin did a magnificent job in articulating the problems men face and the expectations of women.
+
+However, when Kevin Samuels passed away it paved the way for other groups to ascend, fighting their way to social media notoriety. His messages stayed with us so much so mainstream media could no longer define us by the misnomer “incels.”  Note that when you type in to google incel, this is how it defines it. 
+
+plural noun: incels
+
+1. a member of an online community of young men who consider themselves unable to attract women sexually, typically associated with views that are hostile toward women and men who are sexually active.
+
+Yet, the definition does not take into consideration sincere individual men looking for dating advice. Many women have demonstrated through their actions to take advantage of some men by getting free dinners and suckering these men into giving them free gifts online in such platforms as Instagram, Onlyfans, Tendar and many others. This is because we line in a gynocentric community hell bent on blaming men for women’s unhappiness and bad behavior.  In fact, women could shame, berate and talk about aborting male babies without being penalized for their words. However, if men so much as call these women out on their only male platforms they are immediately taken town. 
+
+In spite of all this it has presented opportunities for so-called dating coaches to come out of the woodworks and exploit the situation. These so- called coaches promise men wanting an even playing field a resolution to their female problems. Although this may seem like a welcomed answer to their felling’s of desperation and isolation these coaches only make things worse. The issues lie in the fact that many of these dating coaches have little to no experience with women themselves. Many are armchair quarterbacks who are very well read on dating but have no real world experience. Others have been in long terms relationships or marriage for years but profess to show men how to approach women and spit magnificent game. 
+
+You would be amazed at how those three simple questions are overlooked in favor of the “cult of personality.” This means these young men follow the coaches whom they seem to “vibe” with on a personality level and not the ones presenting valid information and who have valid credentials. The cult of personality can sometimes doom a guy as he so memorized by his guru that he fails to see the guru’s obvious shortcomings. The student becomes a ride or die follower purchasing programs, super chats, Patreon memberships and Onlyfans accounts. The student then becomes an information junkie becoming schooled in theoretical practice on everything the guru has to offer. The net result is the bank account emptied and no real improvement in their lives. 
+
+For those few who actually apply the information realize quickly the heartbreak of rejection and run back to the guru for more information. Afterall, it couldn’t be the guru’s faulty information as the student must has done something wrong. And here comes the upsell which guarantees the student a clear-cut quick way of getting the girl in bed. The cycle then repeats itself.
+
+We then see why the term “incel” may have been coined. For Passport Bros, the con is sold a bit differently. Guys with no dating experience start channels calling themselves a Passport Bro even though they have not really done any extensive travel. Neither have they hooked up with any women overseas. They take advantage of the current Passport hype by doing interviews on their channel with other so-called Passport Bros. This allows them to perpetuate a fraud in order to get subscribers to their channel. 
+
+The truth is that there are no short cuts. And although it may seem that your guru is spitting awesome game.  Unless you get yourself out there into the real world and start talking to women and even experiencing rejection, you won’t learn or even grow from the interactions. Too many young guys are risk adverse which is why they gravitate toward these frauds and fakers. Afterall, it feeds the ego to believe you have a wealth of game knowledge, but the reality is, little to no real-world experience. 
+
+You are never going to get anywhere in life avoiding pain and follow people who profess to be gurus in the dating arena yet are no better off then you. People often ask me why I post so many pictures of myself with beautiful women on my social media channels. It’s not to boast or feed my ego but it is to demonstrate that I have real world experience. And if one were to look carefully at their gurus profile they would see no pictures of them with women. Nor would you ever see them with one. 
+
+It is equivalent to saying that you are a car enthusiastic with a collection of many top sports cars yet never seeing you driving a car. And you would be surprised at how much money these frauds take in. The lesson? Buyer beware and never fail to do your due diligence.
