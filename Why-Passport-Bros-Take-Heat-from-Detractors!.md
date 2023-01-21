@@ -23,3 +23,5 @@ This combined assault hasn’t stopped us and will only help to spread our messa
 The name-calling, shaming, and putdowns are nothing new. In fact, we have seen this before when we started movements like MGTOW, Red Pill, SYSBL, and many others that are the forerunners of Passport Bros. Women had the same response, but perhaps not as loud. The best thing Passport Bros can do is to continue to do what we have been—getting our passports and ignoring the ridicule. Hopefully, American women will see the error of their ways and begin to change. Until then, enjoy the foreign land and the beautiful women!
 
 1. Centers for Disease Control. Antidepressants Use Among Adults: United States, 2015-2018,1 NCHS Data Brief No. 377. September 2020.
+
+Ra Heru Nu Nefer is a dating instructor, spiritual advisor, and noted filmmaker. He is now focusing his efforts on the passport bros movement by taking guys overseas to experience new cultures and people. You can contact him through his website at: [www.worldpassportbros.com](http://www.worldpassportbros.com/)
