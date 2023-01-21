@@ -27,3 +27,5 @@ The truth is that there are no short cuts. And although it may seem that your gu
 You are never going to get anywhere in life avoiding pain and follow people who profess to be gurus in the dating arena yet are no better off then you. People often ask me why I post so many pictures of myself with beautiful women on my social media channels. It’s not to boast or feed my ego but it is to demonstrate that I have real world experience. And if one were to look carefully at their gurus profile they would see no pictures of them with women. Nor would you ever see them with one. 
 
 It is equivalent to saying that you are a car enthusiastic with a collection of many top sports cars yet never seeing you driving a car. And you would be surprised at how much money these frauds take in. The lesson? Buyer beware and never fail to do your due diligence.
+
+Ra Heru Nu Nefer is a dating instructor, spiritual advisor, and noted filmmaker. He is now focusing his efforts on the passport bros movement by taking guys overseas to experience new cultures and people. You can contact him through his website at: [www.worldpassportbros.com](http://www.worldpassportbros.com/)
